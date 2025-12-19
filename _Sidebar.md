@@ -1,1 +1,1 @@
-- [Startseite](Home.md)
+- [Startseite](wiki/Home.md)
