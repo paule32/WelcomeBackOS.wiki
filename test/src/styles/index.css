@@ -1,0 +1,84 @@
+@import './fonts.css';
+@import './tailwind.css';
+@import './theme.css';
+
+@keyframes pulse-glow {
+  0%, 100% {
+    box-shadow: 0 0 20px rgba(147, 51, 234, 0.5),
+                0 0 40px rgba(147, 51, 234, 0.3),
+                0 0 60px rgba(147, 51, 234, 0.2);
+  }
+  50% {
+    box-shadow: 0 0 30px rgba(147, 51, 234, 0.7),
+                0 0 60px rgba(147, 51, 234, 0.5),
+                0 0 90px rgba(147, 51, 234, 0.3);
+  }
+}
+
+.glow-button {
+  animation: pulse-glow 2s ease-in-out infinite;
+}
+
+.glow-button:hover {
+  animation: pulse-glow 1s ease-in-out infinite;
+}
+
+.metallic-header-wrapper {
+  padding: 4px;
+  border-radius: 1.125rem;
+  background: linear-gradient(135deg, 
+    #e0f0ff 0px,
+    #a8d5ff 21px,
+    #5ba3f5 42px,
+    #2563eb 63px,
+    #1e40af 100%);
+  box-shadow: 
+    inset 0 1px 2px rgba(255, 255, 255, 0.2),
+    inset 0 -1px 2px rgba(0, 0, 0, 0.2),
+    0 0 20px rgba(59, 130, 246, 0.4);
+}
+
+@keyframes radial-pulse {
+  0%, 100% {
+    background: radial-gradient(circle at top left, 
+      #60a5fa 0px,
+      #3b82f6 16px,
+      #2563eb 32px,
+      #1e3a8a 64px,
+      #001a3d 100%);
+    box-shadow: 
+      inset 0 0 20px rgba(96, 165, 250, 0.3),
+      inset 0 0 40px rgba(59, 130, 246, 0.2),
+      0 0 30px rgba(96, 165, 250, 0.4);
+  }
+  50% {
+    background: radial-gradient(circle at top left, 
+      #60a5fa 0px,
+      #3b82f6 27px,
+      #2563eb 54px,
+      #1e3a8a 108px,
+      #001a3d 100%);
+    box-shadow: 
+      inset 0 0 40px rgba(96, 165, 250, 0.5),
+      inset 0 0 60px rgba(59, 130, 246, 0.3),
+      0 0 50px rgba(96, 165, 250, 0.6);
+  }
+}
+
+.metallic-header {
+  position: relative;
+  background: radial-gradient(circle at top left, 
+    #60a5fa 0px,
+    #3b82f6 12px,
+    #2563eb 24px,
+    #1e3a8a 48px,
+    #001a3d 100%);
+  box-shadow: 
+    inset 0 0 20px rgba(96, 165, 250, 0.3),
+    inset 0 0 40px rgba(59, 130, 246, 0.2),
+    0 0 30px rgba(96, 165, 250, 0.4);
+}
+
+.bg-navy-900 {
+  background-color: #001a3d;
+}
